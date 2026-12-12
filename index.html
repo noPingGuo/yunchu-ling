@@ -1,0 +1,1066 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#100909"><meta name="description" content="一夜灯花，十二人命。云初令 · 烛下书，五章六结局互动小说。"><meta name="format-detection" content="telephone=no"><meta property="og:title" content="云初令 · 烛下书"><meta property="og:description" content="这一世，换我来执笔。"><meta property="og:image" content="https://nopingguo.github.io/yunchu-ling/art/cover.webp"><link rel="preload" as="image" href="art/title.webp"><link rel="preload" as="image" href="art/cover.webp" media="(max-aspect-ratio:109/100)"><link rel="preload" as="image" href="art/wide.webp" media="(min-aspect-ratio:11/10)"><title>云初令 · 烛下书</title>
+<link rel="icon" href="data:,"><style>*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{color-scheme:dark;--gold:#e6c69b;--hair:#98755388;--ink:#100b0b;--pearl:#ffebd2;--song:"Songti SC","STZhongsong","SimSun","Noto Serif CJK SC",serif;--kai:"Kaiti SC","STKaiti","KaiTi",var(--song);--size:1}
+body{margin:0;background:#0b0707;color:var(--pearl);font:17px var(--song);user-select:none;overflow:hidden}
+main,section,#scenery,#advance,#veil,#embers{position:absolute;inset:0;overflow:hidden}
+[hidden]{display:none!important}
+button{font:inherit;color:inherit;letter-spacing:.09em;background:none;border:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:.48em;padding:0;touch-action:manipulation;min-height:42px;text-shadow:0 1px 6px #000}
+button:disabled{opacity:.48;cursor:default}
+button:focus-visible{outline:2px solid #ffd397;outline-offset:1px}
+button:enabled:active{filter:brightness(1.4);translate:0 1px}
+@media(hover:hover){button:enabled:hover{color:white;filter:brightness(1.28)}}
+svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.45;stroke-linejoin:round;stroke-linecap:round;flex:none}
+#home{background:linear-gradient(0deg,#08040394,transparent 36%),url(art/cover.webp) center 46% / cover}
+.brand{position:absolute;top:calc(4% + env(safe-area-inset-top));left:4%;height:25%;display:flex;mix-blend-mode:screen;align-items:center}
+h1{height:100%;margin:0}h1 img{height:100%;width:auto;filter:saturate(.68)}
+.brand span{writing-mode:vertical-rl;font:clamp(15px,2.2vh,23px) var(--kai);border:1px solid #d8ae7f96;padding:.48em .14em;letter-spacing:.23em;background:#701b18aa;color:#ffdbac;box-shadow:inset 0 0 0 2px #3c0707}
+.verse{position:absolute;top:calc(31% + env(safe-area-inset-top));left:7%;font:clamp(13px,1.95vh,22px)/1.84 var(--kai);letter-spacing:.08em;text-shadow:0 2px 6px black,0 0 12px black}
+.verse:after{content:"";display:block;width:4em;height:1px;background:linear-gradient(90deg,transparent,#d4ab78,transparent);margin-top:1em}
+.tools{position:absolute;right:4%;top:calc(5% + env(safe-area-inset-top));display:flex;flex-direction:column;gap:2vh}
+.tools button{flex-direction:column;color:#f3d7b3;font:clamp(13px,1.9vh,19px) var(--kai);width:46px;gap:.3em}
+.tools i{display:grid;place-items:center;width:2.5em;height:2.5em;background:linear-gradient(135deg,transparent 16%,#260d0c99 16% 84%,transparent 84%);position:relative}
+.tools i:after{content:"";width:74%;height:74%;rotate:45deg;position:absolute;border:1px solid #d6b48b9e;box-shadow:inset 0 0 0 2px #160909,0 0 10px #150908}
+.primary{position:absolute;bottom:calc(9% + env(safe-area-inset-bottom));width:min(69vw,39vh);left:50%;transform:translateX(-50%);text-align:center}
+.brocade,.pair button,.choice,.flat{--cut:11px;clip-path:polygon(var(--cut) 0,calc(100% - var(--cut)) 0,100% var(--cut),100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,var(--cut) 100%,0 calc(100% - var(--cut)),0 var(--cut));position:relative;isolation:isolate;background:linear-gradient(104deg,#906f54,#fdd599,#a38060 72%,#e3c397)}
+.brocade:before,.pair button:before,.choice:before,.flat:before{content:"";position:absolute;inset:1px;clip-path:inherit;background:linear-gradient(110deg,#291816,#150c0cf5);z-index:-1}
+.brocade{width:100%;font:clamp(21px,3.3vh,34px) var(--kai);height:clamp(48px,7vh,78px);letter-spacing:.22em;color:#ffe3b8;--cut:16px}
+.brocade:before,.choice:first-child:before,.choice:hover:before,.flat.selected:before{background:radial-gradient(ellipse at bottom,#912a20,#4e0d0e 68%,#27090a)}
+.brocade:after{content:"";position:absolute;inset:4px 9px;border-block:1px solid #f5ca8280;clip-path:inherit}
+.brocade svg{width:.78em}
+.pair{display:flex;gap:9%;margin:1.8vh 3% 0}
+.pair button{flex:1;color:var(--gold);font:clamp(16px,2.2vh,23px) var(--kai);height:5vh;--cut:10px;background:#bb956e}
+#embers,#veil{pointer-events:none}
+#embers i{position:absolute;bottom:-12px;width:2px;height:2px;border-radius:100%;background:#ffe2a2;box-shadow:0 0 6px 1px #ff8125;animation:rise 13s linear infinite}
+@keyframes rise{0%,100%{opacity:0}27%,63%{opacity:.73}100%{transform:translate(56px,-91vh)}}
+#stage{background:var(--ink)}
+#scenery{bottom:16%;background:#100b0b}
+.shot{position:absolute;inset:0;background:var(--pic) center 30% / cover;mask-image:linear-gradient(#000 62%,transparent 99%);animation:reveal .55s both,drift 14s ease-out forwards}
+@keyframes drift{to{transform:scale(1.055)}}
+@keyframes reveal{from{opacity:0}to{opacity:1}}
+#advance{width:100%;height:100%;cursor:pointer}
+header,footer{position:absolute;display:flex;align-items:center;left:0;right:0;color:#f2d7b5;padding:0 5%;font-size:clamp(14px,1.95vh,20px);text-shadow:0 1px 5px #000}
+header{top:0;background:linear-gradient(#0d0808ec,transparent);padding-top:env(safe-area-inset-top);height:calc(12% + env(safe-area-inset-top));align-items:flex-start}
+header>*{margin-top:1.2vh;min-height:44px;display:flex;align-items:center}
+header button[aria-label]{width:40px;font-size:1.2em;margin-inline:-10px}
+#chapter{margin-left:10px;letter-spacing:.06em}
+.right{margin-left:auto;display:flex;gap:18px}
+footer{bottom:0;border-top:1px solid #bd8a5533;justify-content:space-between;background:#100b0bdd;padding-bottom:env(safe-area-inset-bottom);height:calc(max(7%,46px) + env(safe-area-inset-bottom));font-size:clamp(14px,1.8vh,18px)}
+article{position:absolute;bottom:calc(max(7%,46px) + env(safe-area-inset-bottom));left:0;right:0;padding:10vh 6% 4vh;background:linear-gradient(transparent,#100b0bdb 30%,#100b0bf7 70%);pointer-events:none;text-shadow:0 1px 4px #000}
+#speaker{display:flex;align-items:center;color:var(--gold);gap:14px;font:clamp(21px,3.2vh,32px) var(--kai);letter-spacing:.16em}
+#speaker:before{content:"";width:6px;height:6px;rotate:45deg;background:#a52d26;outline:1px solid #e3bc86;outline-offset:3px;margin-left:5px}
+#speaker:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,#b08757a8,transparent)}
+#line{font-size:calc(var(--size)*clamp(17px,2.32vh,23px));line-height:1.85;letter-spacing:.055em;min-height:5.55em;margin:.85em 0 0;white-space:pre-line}
+#reward{color:#ffcb88;font:16px var(--kai);margin-bottom:14px}
+#reward:empty,#choices:empty{display:none}
+#cue{font-size:12px;position:absolute;right:6%;bottom:2.2vh;color:var(--gold);animation:pulse 1.6s infinite alternate}
+@keyframes pulse{to{opacity:.38;transform:translateY(4px)}}
+#choices,#ending{pointer-events:auto;margin-top:2vh;display:grid;gap:1.15vh}
+.choice{width:100%;text-align:left;padding:1.12vh 5%;justify-content:flex-start;gap:5%;background:linear-gradient(115deg,#a98563,#78544669,#b18b6d);font-size:clamp(17px,2.42vh,23px)}
+.choice:first-child{background:#c16d52}
+.choice>svg:first-child{color:#efae78}
+.choice>svg:last-child{margin-left:auto;width:.85em;color:var(--gold)}
+small{display:block;color:#d4bda8;font:normal .75em/1.45 var(--song);letter-spacing:.03em;margin-top:.32em}
+.decide #line{min-height:0;line-height:1.65}
+.decide article{padding-bottom:2.5vh}
+#ending{grid-template-columns:1fr 1fr}
+.flat{font:18px var(--kai);padding:9px 15px;background:#a88460}
+#veil.flash{animation:flash .65s both}
+@keyframes flash{from{background:#650607bb}to{background:transparent}}
+dialog{background:radial-gradient(ellipse at top,#301713,#140f0e 68%);border:1px solid #b18b63;padding:4px;width:min(92vw,540px);max-height:91dvh;color:var(--pearl);box-shadow:0 20px 80px #000}
+dialog::backdrop{background:#070303bf;backdrop-filter:blur(6px)}
+.paper{border:1px solid #75563894;padding:0 5% 18px}
+.heading,.tabs,.row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.heading{border-bottom:1px solid var(--hair);margin-bottom:16px}
+h2,h3{font:24px var(--kai);letter-spacing:.14em;color:var(--gold);margin:17px 0}
+h3{font-size:19px}
+.heading button{font-size:28px}
+#inside{max-height:calc(90dvh - 114px);overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;font-size:16px;line-height:1.7}
+#inside p{margin:10px 0 18px}
+#inside small{font-size:14px}
+#inside button{font-family:var(--kai);color:var(--gold)}
+#inside .row{padding:12px 0;border-bottom:1px solid #be94572b;text-align:left;width:100%;letter-spacing:.04em}
+#inside .row>span:first-child{flex:1}
+#inside img{width:62px;height:68px;object-fit:cover;object-position:center 25%}
+.tabs{margin-bottom:10px}
+.tabs button{flex:1;border-bottom:1px solid transparent}
+.tabs .active{border-color:#dbad77;background:linear-gradient(transparent,#83372955)}
+input{accent-color:#b95a43;width:46%}
+#notice{position:fixed;left:50%;transform:translateX(-50%);top:15%;background:#311412f5;box-shadow:0 0 30px #100604;border:1px solid var(--hair);padding:11px 20px;font:17px var(--kai);pointer-events:none;width:max-content;max-width:90%}
+#notice:empty{display:none}
+@media(max-height:690px) and (orientation:portrait){
+.brand{height:22%}.verse{top:calc(28% + env(safe-area-inset-top))}.primary{bottom:calc(6% + env(safe-area-inset-bottom))}
+#line{font-size:calc(16px * var(--size));line-height:1.6}.choice{padding:5px 4%;font-size:16px}.choice small{margin:1px 0;font-size:12px}
+}
+@media(min-aspect-ratio: 11/10){
+#home{background:linear-gradient(90deg,#09030370,transparent 65%),url(art/wide.webp) 61% 48% / cover}
+.brand{left:23%;transform:translateX(-50%);height:40%;top:7%}
+.verse{left:23%;transform:translateX(-50%);text-align:center;top:50%;font-size:clamp(16px,2.3vh,26px);letter-spacing:.15em;width:42%}
+.verse:after{margin:1.6vh auto}
+.primary{left:23%;bottom:10%;width:min(29vw,42vh)}
+.tools{top:6%;right:4%;gap:3.5vh}
+#scenery{inset:0 0 0 31%}
+.shot{mask-image:linear-gradient(90deg,transparent,#000 40%);background-position:center 28%}
+header{padding-inline:4%;font-size:19px}
+header>*{margin-top:3vh}
+article,.decide article{left:7%;right:auto;bottom:50%;transform:translateY(50%);padding:0;width:36%;background:none}
+#line{min-height:0;font-size:calc(var(--size)*clamp(18px,1.65vw,28px));text-shadow:0 2px 6px #000,0 0 14px #000}
+#speaker{font-size:clamp(25px,4.4vh,46px)}
+#cue{bottom:-4vh}
+footer{left:7%;width:36%;bottom:4%;padding:0;background:none;font-size:clamp(14px,1.28vw,20px)}
+#choices,#ending{margin-top:3.5vh;gap:1.6vh}
+.choice{font-size:clamp(17px,2.6vh,25px);padding:1.3vh 5%}
+}
+@media(orientation:landscape) and (max-height:590px){
+.primary{width:33vw;bottom:5%}.brand{height:37%;top:4%}.verse{top:43%;font-size:14px}.brocade{height:42px;font-size:19px}.pair button{min-height:35px}
+article,.decide article{width:49%;left:4%;bottom:49%;max-height:73%;overflow:auto;pointer-events:auto}
+#line,.decide #line{font-size:calc(15px * var(--size));line-height:1.45;margin-top:4px}
+#speaker{font-size:19px}.choice{min-height:34px;font-size:15px;padding:3px 4%}.choice small{display:inline;margin-left:6px;font-size:11px}#choices,#ending{margin-top:6px;gap:5px}
+header>*{margin-top:0}header{font-size:15px}footer{left:4%;width:48%;bottom:0}#scenery{left:40%}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+body.still *{animation:none!important;transition:none!important}
+@media(max-aspect-ratio:109/100){
+ .brand{mix-blend-mode:normal}
+ h1{mix-blend-mode:screen}
+ .brand span{background:#4a1210f5}
+ .verse{font-size:min(3.65vw,1.9vh);text-shadow:0 0 3px black,0 2px 5px black,0 0 9px #000}
+ #home:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 47% 13% at 20% 33%,#080404a8,transparent),linear-gradient(270deg,#0a030559,transparent 22%)}
+ .tools button{text-shadow:0 0 4px black,0 2px 5px black}
+ .tools i:after{background:#1c090a88;z-index:-1}
+ .tools i{isolation:isolate}
+ .shot[data-art=yun],.shot[data-art=sun]{background-position:60% 30%}
+ .decide #scenery{bottom:27%}
+ .decide .shot{mask-image:linear-gradient(#000 70%,transparent)}
+}
+@media(max-width:365px){#ending button{font-size:15px;padding-inline:5px;letter-spacing:.04em}}
+#intertitle{position:absolute;inset:0;background:radial-gradient(ellipse,#280e0e,#070405 68%);display:grid;place-content:center;text-align:center;z-index:3;pointer-events:none;animation:curtain 1.95s both}
+#intertitle b{font:clamp(34px,6vh,61px) var(--kai);color:#edc396;letter-spacing:.2em;padding-left:.2em;margin:20px auto;animation:expand 1.9s both}
+#intertitle span{font:18px var(--kai);letter-spacing:.28em;color:#c9735d}
+#intertitle em{font:16px var(--song);letter-spacing:.17em;color:#ceb293;border-top:1px solid #a875506b;padding:20px 16px}
+@keyframes curtain{0%,61%{opacity:1}100%{opacity:0}}
+@keyframes expand{from{opacity:0;transform:scale(.93)}35%{opacity:1}to{transform:scale(1.03)}}
+.shot[data-art=rain]:after,.shot[data-art=wet]:after{content:"";position:absolute;inset:-100px;background:repeating-linear-gradient(104deg,transparent 0 23px,#bbd9ef47 24px,transparent 25px 46px);mask-image:repeating-linear-gradient(177deg,transparent 0 35px,#000 55px,transparent 70px);opacity:.4;animation:shower .52s infinite linear}
+@keyframes shower{to{translate:-23px 80px}}
+.shot[data-art=lamp]:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 51% 35%,#ffac4766,transparent 48%);animation:pulse .41s alternate infinite}
+@media(prefers-reduced-motion:reduce){.shot:after{display:none}}
+
+
+html,body{-webkit-text-size-adjust:100%;overscroll-behavior:none;-webkit-touch-callout:none;-webkit-user-select:none}
+main{height:100%;height:100dvh}
+button{touch-action:manipulation}
+dialog{max-height:91vh;max-height:91dvh}
+dialog:not([open]){display:none}
+#inside{max-height:calc(90vh - 114px);max-height:calc(90dvh - 114px);-webkit-overflow-scrolling:touch}
+.shot{-webkit-mask-image:linear-gradient(#000 62%,transparent 99%)}
+@media(max-aspect-ratio:109/100){.decide .shot{-webkit-mask-image:linear-gradient(#000 70%,transparent)}}
+@media(min-aspect-ratio:11/10){.shot{-webkit-mask-image:linear-gradient(90deg,transparent,#000 40%)}header{padding-left:max(4%,env(safe-area-inset-left));padding-right:max(4%,env(safe-area-inset-right))}}
+dialog.legacy[open]{display:block;position:fixed;z-index:50;inset:0;margin:auto;height:fit-content;box-shadow:0 0 0 120vmax #070303c9}
+@supports not (translate:0 1px){.brand{transform:translateX(0)}@media(min-aspect-ratio:11/10){.brand{transform:translateX(-50%)}}}
+</style></head>
+<body>
+<main>
+<section id="home">
+<div class="brand"><h1><img src="art/title.webp" alt="云初令"></h1><span>烛下书</span></div>
+<div class="verse">一夜灯花，十二人命。<br>这一世，换我来执笔。</div>
+<nav class="tools"><button data-act="sound">乐音</button><button data-act="archive">图鉴</button><button data-act="settings">设置</button></nav>
+<div class="primary"><button id="start" class="brocade" data-act="start">进入故事</button>
+<div class="pair"><button data-act="continue">继续</button><button data-act="chapters">章节</button></div></div>
+</section>
+<section id="stage" hidden>
+<div id="scenery"></div>
+<button id="advance" aria-label="继续阅读"></button>
+<header><button data-act="home" aria-label="返回首页"></button><span id="chapter"></span><div class="right"><button data-act="archive">图鉴</button><button data-act="settings" aria-label="设置"></button></div></header>
+<article>
+<div id="reward"></div><div id="speaker"></div>
+<p id="line" aria-live="polite"></p>
+<div id="choices"></div>
+<div id="ending" hidden></div>
+<span id="cue">◆</span>
+</article>
+<footer><button data-act="auto">自动</button><button data-act="log">回看</button><button data-act="saves">存档</button><button data-act="rewind">回溯</button></footer>
+<div id="veil"></div>
+</section>
+<div id="embers"></div>
+</main>
+<dialog><div class="paper"><div class="heading"><h2></h2><button data-act="close" aria-label="关闭">×</button></div><div id="inside"></div></div></dialog>
+<div id="notice" role="status"></div>
+<script>/* 烛下书 · 剧本一版
+ * 每一段首屏使用段名，后续屏幕依次加 _2、_3……
+ * 条件只读。所有道具、好感、威望均在玩家做出选择后写入。
+ */
+window.story = (() => {
+  const chapters = ['那杯酒','十二双手','灯下有名','关门人','破晓']
+  const initial = {trust:0,heart:0,power:0,pin:false,seal:false,slip:false,roll:false,vow:false,pledge:false,witness:false}
+  const labels = {trust:'顾行之信任',heart:'绣坊人心',power:'主母威望',pin:'针脚暗记',seal:'封存借契',slip:'银柜回单',roll:'领线存根',vow:'联名诉纸',pledge:'谢家认债书',witness:'账房具结'}
+  const nodes = {}
+  let ch = 0
+  function scene(id,mood,lines,exit){
+    const key = i => i ? id+'_'+(i+1) : id
+    lines.forEach(([art,text,who],i)=>{
+      if(nodes[key(i)]) throw Error('重复场次 '+key(i))
+      const out = i+1<lines.length ? {next:key(i+1)}
+        : Array.isArray(exit) ? {choices:exit}
+        : typeof exit==='object' ? exit : {next:exit}
+      nodes[key(i)]={ch,art,text,...(who?{who}:{}),mood,...out}
+    })
+  }
+  const act = (title,hint,to,set={},reward='',when) => ({title,hint,to,set,reward,...(when?{when}:{})})
+  const yun='云初', gu='顾行之', old='老夫人', shen='沈娘子', man='阿满'
+
+  scene('a','night',[
+    ['wine','上辈子，我接过一杯酒，死在自己养大的孩子们面前。'],
+    ['cup','如今又是这只白瓷壶。壶嘴上那道磕痕还没来得及补金。'],
+    ['yun','我真的回到了二十岁。爹娘还在，云家满门的罪名，也还没人动笔写。'],
+    ['night','谢府，二更。重掌中馈的头一晚，祖母便来陪我吃酒。'],
+    ['old','初儿，明早绸行来领人。你那陪嫁绣坊的十二个女工，借他们用三年。','老夫人'],
+    ['book','一纸借契递到灯下。每人预支十两，三年工钱折抵。十二个花押，末尾竟还有我的印。'],
+    ['yun','十两？她们绣一架屏风，我就得给十两。',yun],
+    ['old','嫌少，回头你再添。来，吃了这盏合约酒，也好叫廊下的账房回去交差。',old],
+    ['wine','壶底缠着一根红线。线头一动，牵出一角小字。'],
+    ['letter','「夫人救我。银子一文也没见着。」'],
+    ['wine','杯沿将要沾唇。廊下有人咳了一声。']
+  ],[
+    act('借袖藏线','装作饮过，细看壶底','aPin',{pin:true,heart:1},'针脚暗记 · 人心 +1'),
+    act('倒扣酒盏','当着祖母封存借契','aSeal',{seal:true,power:1},'封存借契 · 威望 +1'),
+    act('请账房进来','留他同饮，听他怎说','aGu',{trust:1},'顾行之信任 +1')
+  ])
+  scene('aPin','night',[
+    ['cup','酒尽数进了袖里。壶底那块垫布上，十二朵小梅花，独有第七朵缺了一瓣。'],
+    ['thread','幼时跟娘学针线，她说绣坊记账有自己的花样。缺瓣是怕有人偷偷照描。'],
+    ['yun','我拈起红线，朝窗外轻轻点了点头。一个湿漉漉的发髻缩回了墙后。']
+  ],'aOut')
+  scene('aSeal','danger',[
+    ['cup','杯口叩在桌上，响得门外脚步都停了。'],
+    ['yun','祖母，我管家头一天就丢了一笔银子。契先封在咱们两人的印下。传出去，也好说您疼我，替我做主。',yun],
+    ['old','她看我半晌，取了私章来。封套合上时，我请众人都记住了时辰。']
+  ],'aOut')
+  scene('aGu','night',[
+    ['gu','门帘挑开。谢府外账房顾行之没接杯，低声道了一句，夫人，您还认得我的字么？'],
+    ['book','认得。去年我驳了他一笔十文钱的车脚费，他写了三页申辩。'],
+    ['yun','认得。你写的契，你来念。慢慢念，错一个字都准你重来。',yun],
+    ['gu','他听懂了我的话。念到「银已付讫」，停了足足三息。']
+  ],'aOut')
+  scene('aOut','danger',[
+    ['old','罢了。天亮前绸行要么领人，要么取回一百二十两。你做主母的，想想拿什么给。',old],
+    ['night','祖母一走，我叫人备车去绣坊。廊下的顾行之追了两步，又停住。'],
+    ['yun','顾先生，车辕上还坐得下一个人。',yun]
+  ],'b')
+
+  ch=1
+  scene('b','night',[
+    ['rain','雨打车篷。顾行之隔着帘子认下，那契是他写的。十二个花押里，有一个是他妹妹的。'],
+    ['gu','阿满写不好名字，只会画只歪兔子。耳朵一长一短。',gu],
+    ['yun','你替人写契，把亲妹妹也写了进去？',yun],
+    ['gu','我写的是上半截。府里的梁管事拿去时，说是请她们过目。等我再见着，底下已粘好了一排花押。',gu],
+    ['book','下晌，绸行送来的整封银子，梁管事提走了。如今对方拿着另一份契，天亮就要来接人。'],
+    ['rain','车轮陷进一道泥辙。他跳下车去推，声音忽然低下来。'],
+    ['gu','我本来劝阿满，认下算了。咱们穷人，三年换一家子平安。她问我，怎的不去卖你那三年？',gu],
+    ['yun','顾先生，你的三年，还来得及拿出来。',yun]
+  ],[
+    act('与他同担','先把自己的印写进供词','bFriend',s=>({trust:s.trust+1,heart:s.heart+1}),'信任 +1 · 人心 +1'),
+    act('查银柜回单','命他交出支银凭据','bSlip',s=>({power:s.power+1,slip:true}),'银柜回单 · 威望 +1'),
+    act('借封条诈问','让管事自乱阵脚','bBluff',s=>({trust:s.trust+1,slip:true}),'银柜回单 · 信任 +1',s=>s.seal)
+  ])
+  scene('bFriend','night',[
+    ['letter','我在随身的笺纸上写明，借契上的印是真的。若有差池，我愿同书契人一道听审。'],
+    ['gu','顾行之拿到纸没来得及吹干，末一笔糊成一团。'],
+    ['gu','夫人，我去和阿满说。那三年，哥哥还她。',gu]
+  ],'bDoor')
+  scene('bSlip','danger',[
+    ['gu','他递来一张窄纸。背后密密写着他母亲的药方，纸边已被手汗浸软。'],
+    ['book','绸行的银子才进柜，转手就支给了谢府。去处写着「京中各处节礼」，下有梁管事的押。'],
+    ['yun','我照抄一份药方还他。他收起纸，退远了一步。']
+  ],'bDoor')
+  scene('bBluff','danger',[
+    ['letter','我让顾行之捎句话去，老夫人已亲自封契，银钱若有短少，明日只问梁管事一人。'],
+    ['rain','车才到巷口，梁家的小厮便赶来递上一纸回单。'],
+    ['book','银钱一文不少，尽数拨作了谢家的节礼。为了自证清白，梁管事连花押都描重了一遍。']
+  ],'bDoor')
+  scene('bDoor','night',[
+    ['silk','三更。绣坊紧紧闩着门。顾行之轻叩三下，门里有人说，哥，你走吧。'],
+    ['yun','阿满，若有人怪罪，就说是我开的门。让开些，我带了钥匙。',yun],
+    ['crowd','我取了陪嫁的钥匙，才插进去半寸，门从里头开了。十二双手都握在那根门闩上。']
+  ],'c')
+
+  ch=2
+  scene('c','night',[
+    ['red','掌柜沈娘子立在最前头。当年母亲给我备嫁，她替我缝过一对枕头，鸳鸯两只都朝外。'],
+    ['red','我就知道夫人总有一天要回来看。可惜，晚了三个月。',shen],
+    ['silk','三个月前，谢府拿走十二架绣屏做礼，一百二十两的工钱，至今还欠着。'],
+    ['yun','我明明批过……',yun],
+    ['letter','沈娘子递来一张旧批条。上头有我的印，只有四个字。「照旧支取」。'],
+    ['red','梁管事说，支的是夫人陪嫁铺子的银钱。如今才晓得，他连绣娘的下三年也一块儿支了。',shen],
+    ['crowd','那兔子是我上月领丝线的时候画的。画好嫌丑，想再添一笔，掌柜的说，别动，底下还有一张呢。',man],
+    ['thread','两张纸叠着，沿花押扎出针孔。领线的面单交去谢府，底下的存根留在坊里。'],
+    ['red','存根都在后屋，积了十几箱。天不亮他们就来，你先要人，还是先要账？',shen]
+  ],[
+    act('循梅花寻根','用缺瓣的针脚核对月份','cPin',s=>({roll:true,heart:s.heart+1}),'领线存根 · 人心 +1',s=>s.pin),
+    act('拆箱找兔子','留在坊里逐张翻检','cRoll',s=>({roll:true,power:s.power+1}),'领线存根 · 威望 +1'),
+    act('给众人读契','让每个人都听清代价','cSpeak',s=>({vow:true,heart:s.heart+1}),'联名诉纸 · 人心 +1')
+  ])
+  scene('cPin','night',[
+    ['thread','我把壶底的小梅花垫在灯下。阿满一看便笑了，急忙去翻第七箱。'],
+    ['book','第七箱，缺一瓣。果然有只歪兔子，隔纸一照，耳朵里透出点点的光。'],
+    ['crowd','我还当您早把娘家教的东西忘了呢。',man],
+    ['yun','忘过一回。',yun]
+  ],'cBack')
+  scene('cRoll','danger',[
+    ['silk','雨水往屋里灌。几箱纸结成了块，我拨了发钗，一层层去挑。'],
+    ['red','夫人这手，从前也做活？',shen],
+    ['yun','做。给谢家大少爷绣书袋，年年都要换。如今想来，他原也用不了那么多。',yun],
+    ['book','第四回剪烛花，沈娘子举起一张薄纸。歪兔子，两只耳朵一长一短。']
+  ],'cBack')
+  scene('cSpeak','sad',[
+    ['crowd','我念到三年里一概不许归家，有个绣娘笑了。'],
+    ['silk','「那我那两头猪，谁去喂呢？」她说完，才晓得自己哭了。'],
+    ['letter','阿满要我把每一句话都写下来。谁手里还有没做完的活，谁的爹卧病在床，谁在秋天订了亲。'],
+    ['thread','这回我把纸翻过来给她们看过，底下再没有一张。她们才一个一个落了押。']
+  ],'cBack')
+  scene('cBack','danger',[
+    ['red','夫人，先别走。您还没问，借契上那方印，是谁给梁管事盖的。',shen],
+    ['yun','我看着沈娘子的手。拇指甲缝里一线朱红。'],
+    ['red','他说盖了印，欠大家的银子就能到手。我娘病着，等不起。我想，夫人的空白批子，他也不是头一回使。',shen],
+    ['letter','头一回，是我忙着替谢景玉备宴，亲口叫她拿着印，先把空纸都盖了。'],
+    ['yun','沈姨，把印带上。咱们回府，给老夫人补一堂家训。',yun]
+  ],'d')
+
+  ch=3
+  scene('d','danger',[
+    ['gate','五更前，绣娘们随车到了谢府。门房抱着胳膊坐在门槛上，一见祖母的轿子便站了起来。'],
+    ['old','谢家门前，闹成这个样子！初儿，叫你掌家，是让你把不体面的事关在门里头。',old],
+    ['yun','那得先让她们进门。',yun],
+    ['night','我请她们进前厅坐，又让人把梁管事请来。他跪下第一句话，便说是奉命行事。']
+  ],s=>s.slip?'dSilver':'dAsk')
+  scene('dSilver','danger',[
+    ['book','我把银柜回单摊开。梁管事怔了一瞬，眼睛直往祖母那里瞧。'],
+    ['yun','十二架屏送过一轮，借来的银子又送一轮。咱们家，到底谁的前程这样金贵？',yun]
+  ],'dTrue')
+  scene('dAsk','danger',[
+    ['yun','我说要查支银的回单，梁管事却咬定银钱早送进绣坊，回单已经交给沈娘子。'],
+    ['red','给我？你敢把送节礼的单子给我？你昨儿叫车用的还是我们坊里的马！',shen],
+    ['room','祖母手里的茶盏磕在桌角。']
+  ],'dTrue')
+  scene('dTrue','danger',[
+    ['old','节礼是我让送的。去岁景玉的同年，三个都升了。咱们家呢？我问你，靠那几架屏风，够敲开几扇门？',old],
+    ['yun','那您是知道，银子没给她们了。',yun],
+    ['old','我只叫他挪用三日！等你补进来，自然就还上了。谁叫他弄什么三年的契！',old],
+    ['lamp','等我补进来。十几年的光阴，一笔一笔，原来都是这五个字。']
+  ],s=>s.seal?'dSeal':'dOpen')
+  scene('dSeal','night',[
+    ['letter','我当众启封。两枚印完好无缺。梁管事伸手去捂那道接缝，被祖母用拐杖拨开。'],
+    ['old','你拿着咱们府里领线的单子，去糊弄人家？',old]
+  ],'dTerms')
+  scene('dOpen','night',[
+    ['book','再叫梁管事取契，他却说谢家这份已送还绸行，改日再来对证。'],
+    ['gu','我亲眼看见你把契塞进了灶膛。那灰还在呢。',gu]
+  ],'dTerms')
+  scene('dTerms','danger',[
+    ['old','好，梁管事革了差事。再交出这私自动印的妇人，绸行要追债，自有她的铺面田宅可以抵。',old],
+    ['red','我娘住的那间小院，也算在里头么？',shen],
+    ['room','没人答她。窗外卖豆腐的梆子已经响了。门一开，祖母就不肯再认方才的话。'],
+    ['yun','趁这支烛还没尽，我得让一个人，白纸黑字写下来。']
+  ],[
+    act('请祖母认债','逼谢府拿家底作保','dPledge',s=>({pledge:true,power:Math.min(3,s.power+1)}),'谢家认债书',s=>s.power>=2||s.slip),
+    act('请顾先生具结','请他担下代书之责','dWitness',s=>({witness:true,trust:s.trust+1}),'账房具结 · 信任 +1',s=>s.trust>0),
+    act('写下我的过失','将用印的旧例公之于众','dMine',{vow:true},'联名诉纸',s=>!s.vow),
+    act('请阿满执笔','让众人推一人出面','dMan',s=>({heart:Math.min(3,s.heart+1)}),'阿满主事',s=>s.vow)
+  ])
+  scene('dPledge','danger',[
+    ['yun','祖母，谢家的铺子，您挑一间出来抵这两笔银子。若舍不得，我这就去收节礼的人家，逐户说明缘故。',yun],
+    ['old','你今日有几分像你母亲。我头回见她，她也这么跟我说话。',old],
+    ['letter','祖母在烛下写了欠条，连三个月前那笔工钱也算了进去。她咬着牙，在「谢」字上落了印。']
+  ],'dLast')
+  scene('dWitness','sad',[
+    ['gu','阿满，明早娘问起来，就说我去外头应个长差。',gu],
+    ['crowd','你自己同她说。去年你离家三个月，娘怕耽误你做事，回来才敢说想你。',man],
+    ['letter','顾行之把自己经手的每一步都写在烛下。写到最后，添了一行小字，请允我先回家禀明老母。']
+  ],'dLast')
+  scene('dMine','night',[
+    ['letter','我在烛下写明，从前如何许人动印，如何只看总数，从不过问工钱发到了谁手上。'],
+    ['crowd','我叫她们挑错。一个绣娘指着末行说，欠了九十三天，夫人少写了一天。'],
+    ['yun','我改过来，等她们一一联署，最后才添上自己的名字。']
+  ],'dLast')
+  scene('dMan','night',[
+    ['crowd','众人推了阿满。她捏着笔犯难，我便教她在联名纸的末尾，写下她平生头一回学的两个字。'],
+    ['letter','「顾满」。烛泪落在一旁，像一只蜷起来睡着的兔子。'],
+    ['crowd','这一张，明早我自己拿给他们看。',man]
+  ],'dLast')
+  scene('dLast','night',[
+    ['lamp','烛芯啪地一响，火苗伏下去。沈娘子在黑暗中握住我的手。'],
+    ['red','夫人，您小时候问我，枕上两只鸳鸯怎么各朝一边。您还记得我是怎么答的？',shen],
+    ['yun','你说，万一水里来了网，总有一只能先看见。',yun]
+  ],'e')
+
+  ch=4
+  // 公堂须证明花押被挪用，以及银钱另有去处。两条证据各有替代途径。
+  const caseReady = s=>(s.roll||s.seal)&&(s.slip||s.witness||s.pledge)
+  scene('e','danger',[
+    ['gate','门外车马声停。绸行东家亲自来了，带着十二辆空轿。'],
+    ['old','开门吧。是交人，是付钱，还是抬着谢家的脸面去见官，你想好了。',old]
+  ],s=>caseReady(s)?'eStrong':(s.roll||s.seal)?'eMoney':'eMark')
+  scene('eStrong','night',[
+    ['book','花押有据可验，钱的去向也有人肯认。若上公堂，第一件被问起的，必是我那枚印。']
+  ],'eWay')
+  scene('eMoney','night',[
+    ['book','花押可以验，钱的去向却没落到纸上。若祖母翻供，凭我一张嘴，能叫谁信？']
+  ],'eWay')
+  scene('eMark','night',[
+    ['book','手里缺了领线的存根，府里那份借契也没保住。只怕上了公堂，梁管事反要说绣娘们赖账。']
+  ],'eWay')
+  scene('eWay','danger',[
+    ['yun','轿帘齐齐掀起。门里门外，都在等我一句话。']
+  ],[
+    act('请官断契','让公堂辨花押、查银钱',s=>caseReady(s)?'justice':'ash'),
+    act('由内宅清偿','取回两笔银子，另算旧账','eHouse'),
+    act('请绣娘开门','让她们当街为自己说话','market',{},'十二人同心',s=>s.vow&&s.heart>=2&&s.witness)
+  ])
+  scene('eHouse','night',[
+    ['old','要在府里了结，便要有个担事的人。银钱有数，你自己挑。',old]
+  ],[
+    act('照认债书办','拿谢家铺子偿清两笔钱','lock',{},'',s=>s.pledge),
+    act('舍一座别院','拿我的嫁妆换众人离府','river'),
+    act('交出沈娘子','以她的私产抵债','cold')
+  ])
+  scene('justice','danger',[
+    ['hall','那天，谢家的轿子停在衙门口。我自己走了进去。跟上来的第一双脚，穿着沈娘子那双缎面鞋。']
+  ],s=>s.roll?'jRoll':'jSeal')
+  scene('jRoll','night',[
+    ['book','把绸行手里的契覆在领线存根上，十二行针孔丝毫不差。连阿满那只兔子的半截耳朵也严丝合缝。']
+  ],'jEnd')
+  scene('jSeal','night',[
+    ['letter','梁管事来不及销毁的那份契，接缝里还藏着半行字。揭裱的匠人念出了声，青丝六绞，白丝四绞。']
+  ],'jEnd')
+  scene('jEnd','dawn',[
+    ['hall','再对银钱，梁管事终于认了移花接木。债归谢家，工钱限期补清。我的印也留在了堂上，等候查问。'],
+    ['dawn','那年春天，京里传遍了谢家靠媳妇贴补的笑话。父亲亲自来接我归家，半句都没问。'],
+    ['sun','直到进了云家门，他才悄悄问我，初儿，爹能替你做点什么？'],
+    ['sun','我说，爹，今日陪我吃顿饭吧。上辈子欠下的那一顿，我已经等了十四年。']
+  ],{end:'云归'})
+  scene('ash','sad',[
+    ['hall','堂上，祖母隔着帘子说，年纪大了，哪里记得清昨夜说过什么。'],
+    ['book','梁管事一口咬定是绣坊收银反悔。案子拖过了春天。绸行没能领走一个人，却封住了坊里所有的货。'],
+    ['silk','等我凑齐银钱，绣坊已经散了。连门口那块旧匾，都劈了给沈娘子的母亲煎药。'],
+    ['lamp','我买下最后一盏灯。此后每晚，用它照着我给十二个人写的信。一封一封，等她们回音。']
+  ],{end:'孤灯'})
+  scene('river','sad',[
+    ['letter','我卖了母亲陪嫁给我的临水别院。先还绸行，再把十二份工钱一包包放在桌上。'],
+    ['red','等下一回谢家缺了银子，夫人还剩几座别院？',shen],
+    ['yun','一座也没了。所以，这次你们带着织机走。我会把陪嫁铺面一间间收回来。下回咱们在自己的铺子里见。',yun],
+    ['river','她们往江南去那天，我去送船。阿满立在船头，隔着春水大声教我，兔子的耳朵要怎么画。']
+  ],{end:'别离'})
+  scene('lock','dawn',[
+    ['book','谢家的脂粉铺换了东家。掌柜送来最后一册账，我亲眼看着两笔银钱分出去，换回作废的契。'],
+    ['old','初儿，好手段。从今往后，这家你一个人当。',old],
+    ['room','祖母当真不再问事。各房的人来我门前讨银子，改口叫我一声小祖宗。'],
+    ['yun','每晚落闩时，我都要站上片刻。门外的人进不来，门里的人，也许再过十年还坐在这把椅子上。']
+  ],{end:'锁春'})
+  scene('cold','sad',[
+    ['red','沈娘子听我说完，只问要半个时辰，好把她娘背出来。'],
+    ['letter','她的田契房契都拿去抵了绸行的债。欠绣坊的工钱，祖母答应从各房月例里慢慢扣。'],
+    ['silk','那年入冬，有人送来一包拆散的喜枕。两只鸳鸯各占一面，再也看不见对方。'],
+    ['thread','我把它们重新绣在一处。绣到水纹，才发现针脚密密麻麻，倒像一张网。']
+  ],{end:'网中人'})
+  scene('market','danger',[
+    ['crowd','阿满接过哥哥的具结书，一只手把门推到底。十二顶轿子堵住了街，连卖豆腐的都停下来听。'],
+    ['gate','她读不全那张供词，便把纸递给路过的先生。自己举起联名诉纸，喊出第一个名字。'],
+    ['crowd','一个名字，一声「在」。等十二个人都应过声，街上有人问，那领了钱的在哪儿？'],
+    ['gu','第十三个人挤到了门口。顾行之说，我代写的契。我陪你们去银柜，把每一笔钱都查出来。',gu]
+  ],'mLast')
+  scene('mLast','dawn',[
+    ['dawn','晌午，银柜查明款项，谢家被迫还债。怕绣娘上门，收过节礼的人家纷纷送回屏风。'],
+    ['thread','第三日，十二架绣屏折卖，工钱分清。沈娘子把库钥匙交出来，众人商定，往后一月换一个人管。'],
+    ['letter','新账第一页，阿满画了一只歪兔子。底下有十一朵小花，留给我的地方只够写两个字。'],
+    ['sun','我提笔，头一回在自家铺子的账上，端端正正写下了「云初」。']
+  ],{end:'十二花朝'})
+  // 场次的特写和情绪差分
+  for (const [art, ids] of Object.entries({
+    seal:'aSeal_3 c_5 cBack_2 dPledge_3 eStrong',
+    carriage:'b_3 b_8 bSlip_3 bDoor_2',
+    wet:'b_7 bFriend_2 bFriend_3 bSlip',
+    aman:'c_7 cPin_3 cSpeak_3 dWitness_2 dMan dMan_3 market_2',
+    rabbit:'cPin_2 cRoll_4 jRoll mLast_3',
+    anger:'d_2 dTrue_3 dTerms',
+    grief:'cBack_3 dTerms_2 cold',
+    sedan:'e market mLast'
+  })) for(const id of ids.split(' ')) nodes[id].art=art
+  return {chapters,start:'a',initial,labels,nodes}
+})()
+</script><script>/* 烛下书 • 乐谱与合成器
+   No samples, fetches or audio dependencies. Each row is a four-beat bar.
+   Bass and lead pitches are semitones from D2 / D4. A lead event contains
+   beat, pitch, optional sustained length in beats, optional grace pitch. */
+(() => {
+  'use strict';
+  const pieces = {
+    home: [58, [
+      [0, [0,0], [.65,7], [1.4,10,1.6,7], [3.4,7]],
+      [-2,[0,5,2.3,3], [2.6,3], [3.1,5], [3.6,7]],
+      [-4,[0,3,2.4], [3.3,0]],
+      [-5,[.2,-2], [1,0], [2,-5]],
+      [0,[0,7], [.8,10], [1,12,2.3,10], [3.5,15]],
+      [3,[0,12,1.5], [1.5,10,.7], [2.3,7,1.45]],
+      [5,[0,5], [.75,10], [1,7,2.3,5]],
+      [-2,[0,5,1.8], [2,3], [2.5,0]],
+      [-4,[0,3], [1,7,1.65], [2.9,5,.9]],
+      [5,[0,0], [.7,3], [1,5,1.55], [2.6,3,1.2]],
+      [-5,[0,-2], [1,0], [1.5,3], [2,-2,1.8]],
+      [0,[0,0,2.7,-2]]
+    ]],
+    night: [48, [
+      [0,[.1,7], [.4,10], [1.7,7]],
+      [0,[1.5,3,1.5], [3.1,5,.6]],
+      [-2,[0,0,2.1], [2.7,-2]],
+      [-5,[.8,-5], [2.4,0]],
+      [3,[.5,3], [1,7,1.6,5], [2.8,10]],
+      [5,[.1,5,2.1], [2.6,3], [3.3,5]],
+      [0,[0,0], [1.7,-5], [3,-2]],
+      [0],
+      [-4,[.2,3], [.8,7], [1.6,10,1.8]],
+      [-2,[0,5,1.9,7], [2.2,3,1.1]],
+      [-5,[.2,-2], [1.6,0], [3,-5]],
+      [0,[.5,0,2.1]]
+    ]],
+    danger: [76, [
+      [0,[0,0], [.45,7], [.7,10], [1,7], [3,0]],
+      [0,[0,-5], [1.5,-4], [2,-5], [3,0]],
+      [-4,[.5,3], [1,7,2.3,5]],
+      [-5,[0,2,1.3,3], [2,0], [2.5,-5], [3,-2]],
+      [0,[0,0], [1,7], [1.5,10], [2,12,1.85]],
+      [5,[0,13,.7,12], [1,12,1.7], [3,7]],
+      [-4,[0,3], [1,0], [1.5,3], [2,7], [3,3]],
+      [-5,[1,-5], [2.5,2], [3,3], [3.5,2]],
+      [0,[0,0,2.6], [3.5,-2]],
+      [-2,[0,-2], [.5,3], [1,5], [2,3,1.4]],
+      [-4,[0,0], [1.5,-4], [2,0], [3,3]],
+      [-5,[0,-5], [.5,2], [.75,3], [1,2]]
+    ]],
+    dawn: [65, [
+      [3,[0,3], [.45,5], [.8,7], [1,10,2.1,7], [3.4,12]],
+      [-2,[0,17,1.2,15], [1.5,15,1.3], [3,12]],
+      [0,[0,10], [.6,7], [1.5,12,2.1,10]],
+      [-4,[0,7,2], [2.5,3], [3.5,5]],
+      [3,[0,7], [1,10], [1.25,12], [1.5,15,2]],
+      [5,[0,12,1.4], [1.5,10,.9], [2.5,7,1.35]],
+      [-2,[0,5], [.5,7], [1,10], [2,5,1.6,3]],
+      [3,[0,3,2]],
+      [-4,[0,7], [1,12,2,10], [3,15]],
+      [0,[0,10], [1,7,1.45], [2.5,5,1.15]],
+      [-2,[0,0], [1,3], [1.3,5], [2,7], [3,10]],
+      [3,[0,3,2.5,5]]
+    ]],
+    sad: [43, [
+      [0,[0,12], [.3,10], [1,7,2.2,5]],
+      [-4,[.45,3,1.8], [2.45,0]],
+      [5,[1,0], [2,5,1.25,3]],
+      [-5,[0,2,2.6,3]],
+      [0,[.5,7], [1.2,10], [2,12,1.8,10]],
+      [-2,[0,10,1.4], [1.5,7,1.2], [3,5]],
+      [-4,[0,3], [1,0], [2,-4]],
+      [-5,[1,-5], [2.3,0], [3,2]],
+      [5,[0,5,2.2,3], [2.5,3,1.3]],
+      [0,[0,0], [.8,3], [1.5,-2], [2,0]],
+      [-5,[0,-5], [1,2,2.25,3]],
+      [0,[0,0,2.75]]
+    ]]
+  };
+  const D = n => 293.664768 * 2 ** (n / 12);
+  const rnd = () => Math.random() * 2 - 1;
+  let ctx, sum, master, wet, hiss, bow, breath, active, barAt, barIndex, scheduled;
+  let wanted = 'home', level = .72, lastFX = -1;
+
+  function gain(to, value = 1) {
+    const g = ctx.createGain();
+    g.gain.value = value;
+    g.connect(to);
+    return g;
+  }
+  function filter(to, type, freq, q) {
+    const f = ctx.createBiquadFilter();
+    f.type = type;
+    f.frequency.value = freq;
+    f.Q.value = q;
+    f.connect(to);
+    return f;
+  }
+  function pan(to, x) {
+    if (!ctx.createStereoPanner) return to;
+    const p = ctx.createStereoPanner();
+    p.pan.value = x;
+    p.connect(to);
+    return p;
+  }
+  function mix(reverb = .4) {
+    const g = gain(sum);
+    g.connect(gain(wet, reverb));
+    return g;
+  }
+  function wave(partials) {
+    return ctx.createPeriodicWave(new Float32Array(partials.length), new Float32Array(partials));
+  }
+  function setup() {
+    master = gain(ctx.destination, level);
+    const limiter = ctx.createDynamicsCompressor();
+    limiter.threshold.value = -12;
+    limiter.knee.value = 9;
+    limiter.ratio.value = 6;
+    limiter.attack.value = .003;
+    limiter.release.value = .22;
+    limiter.connect(master);
+    sum = filter(limiter, 'highpass', 39, .6);
+    breath = wave([0,1,.22,.166,.062,.049,.04,.026,.01,.009]);
+    bow = wave([0,1,.69,.36,.29,.175,.18,.12,.08,.08,.063,.04,.026,.023,.02,.013]);
+    const rate = ctx.sampleRate;
+    hiss = ctx.createBuffer(1, rate * 4, rate);
+    const white = hiss.getChannelData(0);
+    for (let i = 0; i < white.length; i++) white[i] = rnd();
+    const hall = ctx.createBuffer(2, Math.ceil(rate * 2.85), rate);
+    for (let channel = 0; channel < 2; channel++) {
+      const v = hall.getChannelData(channel);
+      let low = 0;
+      for (let i = Math.floor(rate * .028); i < v.length; i++) {
+        const t = i / rate;
+        low += .27 * (rnd() - low);
+        v[i] = low * Math.exp(-2.43 * t) * Math.min(1,(t - .028) * 30);
+      }
+      for (let i = 0; i < 5; i++)
+        v[Math.floor(rate * (.029 + .014 * i + rnd() * .004))] += 1.65 / (i + 1);
+    }
+    wet = ctx.createConvolver();
+    wet.buffer = hall;
+    wet.connect(filter(sum,'highpass',170,.7));
+    effects = mix(.34);
+  }
+  function shape(out, t, amp, attack, life, hold) {
+    const node = gain(out, 0), v = node.gain;
+    v.setValueAtTime(0, t);
+    v.linearRampToValueAtTime(amp, t + attack);
+    if (hold) {
+      v.linearRampToValueAtTime(amp * .79, t + life * .71);
+      v.linearRampToValueAtTime(0, t + life);
+    } else {
+      v.exponentialRampToValueAtTime(.000001, t + life);
+    }
+    return node;
+  }
+  function track(source, start, end) {
+    source.stop(end);
+    if (scheduled) {
+      const owned = scheduled;
+      owned.set(source, {start,end});
+      source.onended = () => owned.delete(source);
+    }
+  }
+  function air(out, t, freq, amp, attack, life, q, hold = false) {
+    const n = ctx.createBufferSource();
+    n.buffer = hiss;
+    n.loop = true;
+    n.connect(filter(shape(out,t,amp,attack,life,hold),'bandpass',freq,q));
+    n.start(t, Math.random() * 3.5);
+    track(n,t,t+life);
+  }
+  function tone(out, t, hz, amp, attack, life, table, from, vib = 0) {
+    const osc = ctx.createOscillator();
+    if (table) osc.setPeriodicWave(table);
+    osc.frequency.setValueAtTime(from || hz, t);
+    if (from) osc.frequency.exponentialRampToValueAtTime(hz,t + Math.min(.16, life * .1));
+    if (vib) {
+      const lfo = ctx.createOscillator(), width = gain(osc.detune, 0);
+      lfo.frequency.value = 4.7 + rnd() * .49;
+      lfo.connect(width);
+      width.gain.setValueAtTime(0, t);
+      width.gain.linearRampToValueAtTime(vib, t + Math.min(.68, life * .65));
+      lfo.start(t);
+      track(lfo,t,t+life);
+    }
+    osc.connect(shape(out, t, amp, attack, life, !!table));
+    osc.start(t);
+    track(osc,t,t+life+.003);
+  }
+  function pluck(out, t, n, amp, grace) {
+    const f = D(n), spread = 1 + rnd() * .0008;
+    const duration = Math.min(5.5, 3.9 * (294/f)**.35);
+    const start = grace === undefined ? f * 1.009 : D(grace);
+    [1,.57,.32,.11,.095,.12,.044,.036,.017].forEach((v,i) => {
+      const r = (i+1) * (1 + .0002 * i*i) * spread;
+      tone(out,t,f*r,amp*v,.003,duration / (1 + .47*i),null,start*r,i < 2 ? 4 : 0);
+    });
+    air(out,t,1950,amp * .53,.002,.105,1.1);
+    tone(out,t,176,amp * .35,.003,.24);
+  }
+  function chime(out, t, n, amp) {
+    [[1,1,4.1],[1.002,.47,3.3],[2.005,.32,2.4],[2.71,.17,1.25],[4.13,.087,1.1],[5.6,.038,.48]].forEach(
+      ([ratio,v,d]) => tone(out,t,D(n) * ratio,amp*v,.005,d)
+    );
+  }
+  function drum(out,t,v) {
+    tone(out,t,71,v,.009,1.75,null,96);
+    tone(out,t,129,v*.48,.004,.73,null,160);
+    tone(out,t,216,v*.22,.001,.36);
+    air(out,t,385,v*.98,.003,.38,.8);
+  }
+  function bar(i, t) {
+    const [bpm, bars] = pieces[wanted], b = 60 / bpm;
+    const [root, ...notes] = bars[i % bars.length];
+    const {left,right,mid} = active;
+    const cycle = Math.floor(i / bars.length);
+    const tense = wanted === 'danger', dark = wanted === 'night';
+    const thin = (cycle + Math.floor(i / 4)) % 4 === 3;
+    const strength = thin ? .66 : .92 + .07 * rnd();
+    const bass = root - 24, span = b * 5.05;
+    for (const side of [-1,1]) {
+      const out = side < 0 ? left : right;
+      tone(out,t,D(bass)* (1 + side * .0022),.059*strength,b*1.1, span,bow,null,4);
+      const harmony = bass + (i % 3 === 2 ? 12 : 7);
+      tone(out,t + b * .39,D(harmony)*(1 - side*.003), .031*strength,b,span,bow,null,6);
+    }
+    pluck(left,t,bass + 12,.073 * strength);
+    if (!thin && (!dark || i % 2)) pluck(left,t + b*(tense ? 1.48 : 2.07),bass + 19,.047);
+    if (tense) {
+      drum(mid,t,.136);
+      if (i%3) drum(mid,t+b*2,.074);
+      if (i%4 === 2) drum(mid,t+b*3.47,.09);
+    }
+    if (dark || tense) air(right,t,1740,.013,1.1,span,.65,true);
+    air(left,t,336+rnd()*80,.037,b,span,1.2,true);
+    if ((i + cycle) % 4 === 0) chime(right,t + b * .08, root + 12,.027);
+    for (const [beat,p,length,grace] of notes) {
+      const s = t + beat*b + .018*(1+rnd());
+      if (length && !thin && !(cycle % 2 && i % 4 === 0)) {
+        const life = length * b + .24, f = D(p);
+        tone(right,s,f,.078 * strength,.108,life,breath,grace !== undefined ? D(grace) : f*.982,18);
+        air(right,s,f*3.1,.015,.08,life,1.2,true);
+        if (i % 3 === 0) pluck(left,s,p - 12,.041);
+      } else {
+        pluck(mid,s,p,.098*strength,grace);
+      }
+    }
+  }
+  function tick() {
+    if (!active || !level || document.hidden) return;
+    if (barAt < ctx.currentTime) barAt = ctx.currentTime + .03;
+    if (barAt < ctx.currentTime + .42) {
+      scheduled = active.sources;
+      try { bar(barIndex++,barAt); }
+      finally { scheduled = null; }
+      barAt += 240 / pieces[wanted][0];
+    }
+  }
+  function change() {
+    const now = ctx.currentTime;
+    if (active) {
+      const old = active.bus;
+      old.gain.setTargetAtTime(0,now,.21);
+      for (const [src, {start,end}] of active.sources) {
+        if (start > now + .01) src.stop(now);
+        else if (end > now + 1.8) src.stop(now + 1.8);
+      }
+    }
+    const bus = mix(.58);
+    bus.gain.value = .001;
+    bus.gain.setTargetAtTime(1,now,active ? .32 : .095);
+    active = {bus, sources:new Map(), left:pan(bus,-.38), right:pan(bus,.31), mid:pan(bus,.025)};
+    barIndex = 0;
+    barAt = now + .075;
+    tick();
+  }
+  let effects;
+  function unlock() {
+    if (!ctx) {
+      const Audio = window.AudioContext || window.webkitAudioContext;
+      if (!Audio) return;
+      try {
+        ctx = new Audio();
+        setup();
+        change();
+        setInterval(tick,125);
+      } catch {
+        ctx?.close().catch(() => {});
+        ctx = null;
+        return;
+      }
+    }
+    if (ctx.state !== 'running' && !document.hidden) ctx.resume().catch(() => {});
+  }
+  document.addEventListener('visibilitychange', () => {
+    if (!ctx) return;
+    if (document.hidden) ctx.suspend().catch(() => {});
+    else unlock();
+  });
+  window.score = {
+    unlock,
+    scene(name) {
+      if (name === wanted || !Object.prototype.hasOwnProperty.call(pieces,name)) return;
+      wanted = name;
+      if (ctx) change();
+    },
+    volume(v) {
+      if (!Number.isFinite(v)) return;
+      level = Math.min(1, Math.max(0,v));
+      if (ctx) master.gain.setTargetAtTime(level,ctx.currentTime,.018);
+    },
+    fx(name) {
+      if (!ctx || !level || document.hidden) return;
+      const t = ctx.currentTime + .009, out = effects;
+      if (t-lastFX < .078 && name === 'next') return;
+      lastFX = t;
+      switch (name) {
+        case 'next':
+          tone(out,t,655+rnd()*20,.029,.002,.123);
+          tone(out,t,1006,.014,.002,.085);
+          air(out,t,1430,.027,.003,.13,.6);
+          break;
+        case 'choose':
+          pluck(out,t,-5,.095);
+          pluck(out,t+.075,7,.057);
+          drum(out,t,.078);
+          break;
+        case 'page':
+          air(out,t,1150,.078,.025,.24,.7);
+          air(out,t+.059,730,.079,.067,.31,1.25);
+          air(out,t+.102,2320,.042,.018,.29,1.28);
+          break;
+        case 'item':
+          chime(out,t,12,.057);
+          chime(out,t+.19,19,.04);
+          break;
+        case 'end':
+          drum(out,t,.145);
+          [0,7,10,12].forEach((n,i) => pluck(out,t+i*.14,n-12,.096));
+          chime(out,t+.72,12,.045);
+          break;
+      }
+    }
+  };
+})();
+</script><script>
+(function(){
+ const d=document.querySelector('dialog');
+ if(typeof d.showModal!=='function'){
+  d.className='legacy';Object.defineProperty(d,'open',{get(){return this.hasAttribute('open')}});
+  d.showModal=function(){this.setAttribute('open','');document.querySelector('main').style.pointerEvents='none'};
+  d.close=function(){this.removeAttribute('open');document.querySelector('main').style.pointerEvents=''};
+ }
+ document.addEventListener('WeixinJSBridgeReady',()=>window.score.unlock(),false);
+ document.addEventListener('touchstart',()=>window.score.unlock(),{passive:true});
+ if('serviceWorker' in navigator && location.protocol==='https:'){
+   window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js',{scope:'./',updateViaCache:'none'}).catch(()=>{}))
+ }
+})();
+'use strict';
+(()=>{
+const $=s=>document.querySelector(s),{nodes,initial,chapters,labels,start}=story;
+const artURL=id=>window.embeddedArt?.[id]||'art/'+id+'.webp';
+const paths={
+ home:'M15 4L7 12L15 20',arrow:'M8 4L16 12L8 20',
+ sound:'M9 17V5L20 3V15M9 17a3.5 2.7 0 1 1-7 0a3.5 2.7 0 1 1 7 0M20 15a3.5 2.7 0 1 1-7 0a3.5 2.7 0 1 1 7 0M9 9L20 7',
+ mute:'M4 4L20 20M9 17V5L20 3V14M9 17a3.5 2.7 0 1 1-7 0a3.5 2.7 0 1 1 7 0',
+ archive:'M12 6Q8 3 2 5V19Q8 17 12 20Q16 17 22 19V5Q16 3 12 6V20M5 9H8M16 9H19M5 12H8M16 12H19',
+ settings:'M10 2H14L15 5L17 6L20 5L22 9L19.5 11V13L22 15L20 19L17 18L15 19L14 22H10L9 19L7 18L4 19L2 15L4.5 13V11L2 9L4 5L7 6L9 5ZM16 12A4 4 0 1 1 8 12A4 4 0 1 1 16 12',
+ chapters:'M7 6H21M7 12H21M7 18H21M2 6H3M2 12H3M2 18H3',
+ continue:'M6 3V21L20 12Z',auto:'M3 5V19L13 12ZM14 5L23 12L14 19',
+ log:'M3 4V10H9M3 10A9 9 0 1 1 4 17M12 7V12L16 15',
+ saves:'M3 3H17L21 7V21H3ZM7 3V10H16V3M7 21V14H17V21',
+ rewind:'M21 5V19L11 12ZM10 5L1 12L10 19',
+ lotus:'M12 20Q4 13 12 3Q20 13 12 20ZM12 20Q3 19 2 9L8 12M12 20Q21 19 22 9L16 12',
+ cup:'M2 5H22Q20 14 12 14Q4 14 2 5ZM12 14V19M7 20H17',
+ talk:'M3 11Q3 3 12 4Q21 4 21 11Q21 18 12 18L6 21L7 17Q3 15 3 11ZM8 11H9M12 11H13M16 11H17',
+ lock:'M5 10H19V21H5ZM8 10V7A4 4 0 0 1 16 7V10M12 14V17'
+};
+const icon=k=>'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+paths[k]+'"/></svg>';
+for(const b of document.querySelectorAll('button[data-act]')){
+ let k=b.dataset.act;
+ if(paths[k])b.insertAdjacentHTML('afterbegin',b.closest('.tools')?'<i>'+icon(k)+'</i>':icon(k));
+}
+$('#start').insertAdjacentHTML('beforeend',icon('arrow'));
+for(let i=0;i<24;i++){
+ let t=document.createElement('i');t.style.cssText='left:'+Math.random()*98+'%;animation-delay:-'+Math.random()*17+'s;animation-duration:'+(8+Math.random()*11)+'s';$('#embers').append(t)
+}
+const key='yun-chu.candle.1',dialog=$('dialog'),inside=$('#inside'),stage=$('#stage');
+let db={auto:null,slots:[],chapters:{},ends:{},vol:.64,still:false,size:1,delay:5},state,auto=false,timer,noticeTimer,confirmAction,lockUntil=0;
+try{Object.assign(db,JSON.parse(localStorage.getItem(key)||'{}'))}catch{}
+function notify(msg){
+ let box=$('#notice');(dialog.open?dialog:document.body).append(box);box.textContent=msg;clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>box.textContent='',2100)
+}
+function write(){try{localStorage.setItem(key,JSON.stringify(db));return true}catch{notify('浏览器未允许存储，本次进度仅在此页保留');return false}}
+const copy=x=>JSON.parse(JSON.stringify(x)), n=()=>nodes[state.id], val=(x,s)=>typeof x==='function'?x(s):x;
+const num=i=>'一二三四五六七八九十'[i], title=i=>'第'+num(i)+'章　'+chapters[i];
+function prefs(){
+ score.volume(db.vol);document.body.classList.toggle('still',db.still);document.body.style.setProperty('--size',db.size);
+ $('.tools i').innerHTML=icon(db.vol?'sound':'mute');$('.tools button').lastChild.textContent=db.vol?'乐音':'静音'
+}
+prefs();
+function setAuto(on){
+ auto=on;clearTimeout(timer);
+ $('[data-act=auto]').innerHTML=icon('auto')+(auto?'暂停':'自动');
+ if(on&&!dialog.open&&!document.hidden)timer=setTimeout(()=>forward(),db.delay*1000)
+}
+function home(){
+ $('#intertitle')?.remove();
+ close();setAuto(false);stage.hidden=true;$('#home').hidden=false;document.body.dataset.node='';
+ $('#scenery').textContent='';score.scene('home');
+ $('[data-act=continue]').disabled=!db.auto;
+}
+function openGame(data){
+ close();$('#home').hidden=true;stage.hidden=false;state=copy(data);setAuto(false);render()
+}
+function fresh(){openGame({id:start,s:{...initial},past:[],reward:''})}
+function render(){
+ const node=n(),{art,ch,end,choices}=node;
+ $('#intertitle')?.remove();
+ if(['a','b','c','d','e'].includes(state.id)&&!db.still&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+  const card=document.createElement('div');card.id='intertitle';
+  card.innerHTML='<span>第'+num(ch)+'章</span><b>'+chapters[ch]+'</b><em>'+['二更 · 谢府','夜雨 · 长街','三更 · 绣坊','五更 · 前厅','卯时 · 府门'][ch]+'</em>';
+  stage.append(card);setTimeout(()=>card.remove(),1970)
+ }
+ document.body.dataset.node=state.id;
+ state.time=new Date().toLocaleString('zh-CN',{hour12:false});
+ db.auto=copy(state);
+ if(!state.past.length||nodes[state.past[state.past.length-1].id].ch!==ch)db.chapters[ch]=copy(state);
+ if(end)db.ends[end]=copy(state);
+ write();score.scene(node.mood);
+ const scene=$('#scenery');
+ if(scene.lastChild?.dataset.art!==art){
+  const img=document.createElement('div');img.className='shot';img.dataset.art=art;
+  img.style.setProperty('--pic','url("'+artURL(art)+'")');scene.append(img);
+  while(scene.childNodes.length>2)scene.firstChild.remove();
+  const prev=img.previousSibling;if(prev)setTimeout(()=>prev.remove(),610)
+ }
+ if(node.next){const preload=new Image();preload.src=artURL(nodes[val(node.next,state.s)].art)}
+ stage.classList.toggle('decide',!!(choices||end));
+ $('#chapter').textContent=title(ch);
+ $('#reward').textContent=state.reward;
+ $('#speaker').textContent=end?'终局 · '+end:node.who||(choices?'你当如何':chapters[ch]);
+ $('#line').textContent=node.text;
+ if($('#line').animate&&!db.still&&!matchMedia('(prefers-reduced-motion:reduce)').matches)$('#line').animate([{opacity:.22,transform:'translateY(5px)'},{opacity:1,transform:'none'}],{duration:360});
+ $('#cue').hidden=!!(end||choices);$('#advance').hidden=!node.next;
+ $('#choices').innerHTML='';
+ choices?.forEach((c,i)=>{
+  if(c.when&&!c.when(state.s)&&choices.length>3)return;
+  let off=c.when&&!c.when(state.s);
+  let hint={'借封条诈问':'需封存借契','循梅花寻根':'需针脚暗记','请绣娘开门':'需联名诉纸、具结与两点人心','照认债书办':'需谢家认债书'};
+  $('#choices').insertAdjacentHTML('beforeend','<button class="choice" data-index="'+i+'" '+(off?'disabled':'')+'>'+icon(off?'lock':['lotus','cup','talk','lotus'][i])+'<span>'+c.title+'<small>'+(off?hint[c.title]||'条件未满足':c.hint)+'</small></span>'+icon('arrow')+'</button>')
+ });
+ $('#ending').hidden=!end;
+ $('#ending').innerHTML=end?btn('rewind','回溯抉择')+btn('ends','结局册 · '+Object.keys(db.ends).length+'/6'):'';
+ if(end)score.fx('end');
+ $('article').scrollTop=0;
+ $('[data-act=rewind]').disabled=!state.past.some(e=>e.picked!==undefined);
+ $('[data-act=auto]').disabled=!node.next;
+ setAuto(auto&&!!node.next)
+}
+function forward(i){
+ if(stage.hidden||dialog.open||performance.now()<lockUntil)return;
+ if($('#intertitle')){$('#intertitle').remove();return}
+ const node=n(),c=node.choices?.[i];
+ if(!node.next&&(!c||c.when&&!c.when(state.s)))return;
+ state.past.push({id:state.id,s:state.s,picked:i,reward:state.reward});
+ if(c){
+  state.s={...state.s,...val(c.set,state.s)};
+  score.fx(c.reward?'item':'choose');const v=$('#veil');v.className='';void v.offsetWidth;v.className='flash'
+ }else score.fx('next');
+ state.reward=c?.reward||'';state.id=val(c?c.to:node.next,state.s);
+ lockUntil=performance.now()+(matchMedia('(prefers-reduced-motion:reduce)').matches?0:c?360:115);
+ render()
+}
+const btn=(act,t,cl='flat')=>'<button class="'+cl+'" data-act="'+act+'">'+t+'</button>';
+function close(){if(dialog.open)dialog.close();$('#notice').textContent=''}
+function show(name,html){
+ setAuto(false);$('h2').textContent=name;inside.innerHTML=html;
+ if(!dialog.open)dialog.showModal();inside.scrollTop=0
+}
+function ask(t,fn){confirmAction=fn;show('请确认','<p>'+t+'</p><div class="tabs">'+btn('close','取消')+btn('yes','确定','flat selected')+'</div>')}
+function resume(d){ask('读取「'+title(nodes[d.id].ch)+'」将替换自动进度，手动存档会保留。',()=>openGame(d))}
+function rewind(k){
+ const e=state.past[k];openGame({...e,past:state.past.slice(0,k)})
+}
+function settings(){
+ show('设置','<label class="row">乐音与音效<input type="range" min="0" max="100" value="'+Math.round(db.vol*100)+'" id="vol"></label><label class="row">自动间隔　<span id="secs">'+db.delay+' 秒</span><input type="range" id="delay" min="3" max="12" value="'+db.delay+'"></label><div class="row">正文字号'+btn('small','小',db.size<1?'flat selected':'flat')+btn('mid','中',db.size===1?'flat selected':'flat')+btn('large','大',db.size>1?'flat selected':'flat')+'</div><div class="row">减少动态效果'+btn('still',db.still?'已开启':'已关闭')+'</div><div class="tabs">'+btn('saves','存档与读取')+btn('chapters','章节')+'</div><small>点击画面或按空格继续，数字键选择，Esc 关闭菜单。进度自动保存在当前浏览器。</small><p>云初令 · 烛下书</p><small>非官方原创外传。取材于剧版《云初令》与朝云紫原著，绣坊案为虚构。画面依所供设定以 AI 辅助绘制，配乐为原创合成乐。</small>')
+}
+function saves(){
+ show('存档与读取',[db.auto,...Array.from({length:4},(_,i)=>db.slots[i])].map((d,i)=>'<div class="row"><span>'+(i?'存档 '+num(i-1):'自动进度')+'<small>'+(d?title(nodes[d.id].ch)+'<br>'+d.time:'空')+'</small></span>'+(d?btn('read'+i,'读取',''):'')+(i&&!stage.hidden?btn('save'+i,'写入',''):'')+'</div>').join(''))
+}
+function archive(tab){
+ let html='<div class="tabs">'+['人物','线索','结局'].map((t,k)=>btn('tab'+k,t,tab===k?'active':'')).join('')+'</div>';
+ const s=db.auto?.s||initial;
+ if(tab===0){
+  html+=[['wine','云初','谢府主母 · 重活一世，重掌中馈','power'],['old','老夫人','谢家祖母 · 以门户体面为先'],['gu','顾行之','谢府外账房 · 经手府中银钱','trust'],['red','沈娘子','绣坊掌柜 · 替云初照看陪嫁产业','heart']].map(([a,name,desc,k])=>'<div class="row"><img alt="" src="'+artURL(a)+'"><span>'+name+'<small>'+desc+'</small>'+(k?'<small>'+labels[k]+'　'+'◆'.repeat(s[k])+'◇'.repeat(3-s[k])+'</small>':'')+'</span></div>').join('')
+ }else if(tab===1){
+  html+='<small>当前周目 · 已得 '+Object.values(s).filter(v=>v===true).length+' / 7</small>';
+  const clues={
+   pin:['thread','壶底第七朵梅花少了一瓣，绣坊用它分辨月份。'],
+   seal:['seal','我与祖母共同加封的借契，接缝处或许还留着旧纸。'],
+   slip:['book','梁管事落了押。银子出柜，转作谢府的节礼。'],
+   roll:['rabbit','阿满的歪兔子。若针孔一一重合，便可验明花押。'],
+   vow:['crowd','绣娘与我一同署名。要在街上开口，还需人心与账房的证词。'],
+   pledge:['letter','祖母亲笔认下两笔银子，谢家铺产可用来抵债。'],
+   witness:['gu','顾行之写下经手借契的始末，愿意出面作证。']
+  };
+  for(const [k,v] of Object.entries(s))if(v===true)html+='<div class="row"><img alt="" src="'+artURL(clues[k][0])+'"><span>'+labels[k]+'<small>'+clues[k][1]+'</small></span></div>';
+  if(!Object.values(s).includes(true))html+='<p>灯下尚无凭据。所得线索会随抉择记在这里。</p>'
+ }else{
+  html+='<small>历次结局 · 已达成 '+Object.keys(db.ends).length+' / 6</small>';
+  for(const e of Object.values(nodes).filter(o=>o.end)){
+   let d=db.ends[e.end];html+=d?btn('end'+e.end,'<img src="'+artURL(e.art)+'" alt=""><span>'+e.end+'<small>重读结局</small></span>'+icon('arrow'),'row'):'<div class="row">◇　尚未解锁</div>'
+  }
+ }
+ show('图鉴',html)
+}
+function handle(a){
+ score.fx('page');
+ switch(a){
+ case 'close':return close();
+ case 'yes':return confirmAction();
+ case 'home':return home();
+ case 'start':return db.auto?ask('从头开始会替换自动进度，已解锁的章节、结局和手动存档都会保留。',fresh):fresh();
+ case 'continue':return openGame(db.auto);
+ case 'settings':return settings();
+ case 'sound':db.vol=db.vol?0:.64;prefs();write();return;
+ case 'auto':return setAuto(!auto);
+ case 'archive':return archive(0);
+ case 'ends':return archive(2);
+ case 'saves':return saves();
+ case 'chapters':return show('章节','<small>从最近一次进入本章时的状态开始</small>'+chapters.map((t,k)=>db.chapters[k]?btn('ch'+k,title(k)+icon('arrow'),'row'):'<div class="row">'+title(k)+icon('lock')+'</div>').join(''));
+ case 'rewind':return show('回溯抉择','<small>返回抉择之前，撤回此后的进度与所得。</small>'+state.past.map((e,k)=>e.picked===undefined?'':btn('back'+k,'<span>'+title(nodes[e.id].ch)+'<small>'+nodes[e.id].choices[e.picked].title+'</small></span>'+icon('rewind'),'row')).reverse().join(''));
+ case 'log':show('回看',[...state.past,state].map(e=>{const o=nodes[e.id];return '<small>'+(o.who||title(o.ch))+'</small><p>'+o.text+'</p>'+(e.picked===undefined?'':'<h3>◇ '+o.choices[e.picked].title+'</h3>')}).join(''));inside.scrollTop=inside.scrollHeight;return;
+ case 'small':case 'mid':case 'large':case 'still':if(a==='still')db.still=!db.still;else db.size={small:.91,mid:1,large:1.14}[a];prefs();write();return settings()
+ }
+ const i=Number(a.slice(-1));
+ if(a.startsWith('tab'))archive(i);
+ if(a.startsWith('ch'))resume(db.chapters[i]);
+ if(a.startsWith('read'))resume(i?db.slots[i-1]:db.auto);
+ if(a.startsWith('back'))rewind(+a.slice(4));
+ if(a.startsWith('end'))resume(db.ends[a.slice(3)]);
+ if(a.startsWith('save')){
+  const save=()=>{db.slots[i-1]=copy(state);const ok=write();saves();if(ok)notify('进度已保存')};
+  db.slots[i-1]?ask('覆盖该位置已有的手动存档？',save):save()
+ }
+}
+document.addEventListener('pointerdown',()=>score.unlock());
+document.addEventListener('click',e=>{if($('#intertitle')&&!dialog.open){$('#intertitle').remove();e.stopImmediatePropagation()}},true);
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');
+ if(!b){if(e.target===dialog)close();else if(e.target.closest('article')&&!dialog.open)forward();return}
+ if(b.dataset.act)handle(b.dataset.act);
+ else if(b.id==='advance')forward();
+ else if(b.dataset.index!==undefined)forward(+b.dataset.index)
+});
+document.addEventListener('input',e=>{
+ if(e.target.id==='vol'){db.vol=e.target.value/100;prefs();write()}
+ if(e.target.id==='delay'){db.delay=+e.target.value;$('#secs').textContent=db.delay+' 秒';write()}
+});
+document.addEventListener('keydown',e=>{
+ score.unlock();if(dialog.open||e.repeat)return;
+ if(e.key==='Escape'){settings();return}
+ if(stage.hidden)return;
+ if(e.code==='Space'||e.key==='ArrowRight'){e.preventDefault();forward()}
+ else if(/^[1-4]$/.test(e.key)){
+  const option=$('#choices').children[+e.key-1];
+  if(option&&!option.disabled)forward(+option.dataset.index)
+ }
+});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)setAuto(false)});
+home()
+})();
+</script>
+</body></html>
